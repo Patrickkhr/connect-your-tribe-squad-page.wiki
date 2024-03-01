@@ -190,5 +190,5 @@ We konden iets beter overleggen met de aanpassingen die we gemaakt hadden voorde
 
 # Roadmap sprint 7
 
-<img width="983" alt="image" src="https://github.com/Patrickkhr/connect-your-tribe-squad-page/assets/143999685/09d4365e-68a5-491f-808c-8af95337c4dd">
+<img width="975" alt="image" src="https://github.com/Patrickkhr/connect-your-tribe-squad-page/assets/143999685/da5b1d7d-d530-457a-b537-df86ec803d1b">
 
