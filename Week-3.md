@@ -180,4 +180,9 @@ De samenwerking was prima, voor ons gevoel hadden we niet heeel veel meer te doe
 ## Kampvuursessie ronde 2
 
 ### Wat ging goed?
+
+De samen werking ging goed we hadden geen problemen met elkaar en bespraken het goed als iemand wat ging pushen zodat we conflicten konden vermijden
+
 ### Wat kan er beter?
+
+We konden iets beter overleggen met de aanpassingen die we gemaakt hadden voorderest was alles goed
