@@ -186,3 +186,9 @@ De samen werking ging goed we hadden geen problemen met elkaar en bespraken het 
 ### Wat kan er beter?
 
 We konden iets beter overleggen met de aanpassingen die we gemaakt hadden voorderest was alles goed
+
+
+# Roadmap sprint 7
+
+<img width="978" alt="image" src="https://github.com/Patrickkhr/connect-your-tribe-squad-page/assets/143999685/d9f8ace5-c9d1-42d5-87f0-d067af6fc870">
+
