@@ -89,9 +89,12 @@ if (query.name || query.id) {
 
 # 4. Integreren ✈️
 
+We hebben het live gezet via een hosting website.
 
 
 # 5. Testen ✅
+
+We hebben voor het testen met elkaar de functies getest en gekeken of de filters werkte zoals bedoeld en daardoor kwamen we problemen tegen dat het bijvoorbeeld eerst hoofdletter gevoelig was en hebben we deze problemen hierdoor opgelost.
 
 # Kampvuur sessie
 
